@@ -238,5 +238,13 @@
     "display_date": "25/11/2026",
     "folder": "2026-11-25-BM-2026-62e12444",
     "source": "BridgeMaster"
+  },
+  {
+    "id": "BM-2026-7ae61556",
+    "title": "בוקר ברידג'",
+    "date": "2026-12-01",
+    "display_date": "01/12/2026",
+    "folder": "2026-12-01-BM-2026-7ae61556",
+    "source": "BridgeMaster"
   }
 ]

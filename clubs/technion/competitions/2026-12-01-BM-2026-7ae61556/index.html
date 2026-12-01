@@ -1,0 +1,1294 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>BridgeMaster – תוצאות אישיות</title>
+<style>
+body { font-family: Arial, sans-serif; background: #f4f7fa; margin: 20px; direction: rtl; }
+.page { display: none; max-width: 1000px; margin: auto; background: white; padding: 20px; border-radius: 10px; }
+.page.active { display: block; }
+h1, h2, h3, .meta { text-align: center; }
+table { width: 100%; border-collapse: collapse; margin: 10px 0 22px; }
+th { background: #1f4e78; color: white; padding: 8px; border: 1px solid #888; }
+td { padding: 7px; border: 1px solid #aaa; text-align: center; }
+.gap { border: none; background: white; width: 14px; }
+.link { border: none; background: none; color: #0645ad; text-decoration: underline; cursor: pointer; font: inherit; }
+.opponent { max-width: 560px; margin: 18px auto; }
+.hands { display: grid; grid-template-columns: 1fr 1fr 1fr;
+          grid-template-areas: ". north ." "west . east" ". south .";
+          gap: 18px; max-width: 760px; margin: 30px auto; }
+.north { grid-area: north; } .west { grid-area: west; }
+.east { grid-area: east; } .south { grid-area: south; }
+.hands > div { border: 1px solid #aaa; border-radius: 8px; padding: 12px; background: #fafafa; }
+button { padding: 7px 12px; }
+</style>
+<script>
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(function(page) {
+    page.classList.remove('active');
+  });
+  var target = document.getElementById(id);
+  if (target) {
+    target.classList.add('active');
+    window.scrollTo(0, 0);
+    location.hash = id;
+  }
+}
+window.addEventListener('load', function() {
+  showPage(location.hash.substring(1) || 'ranking');
+});
+window.addEventListener('hashchange', function() {
+  showPage(location.hash.substring(1) || 'ranking');
+});
+</script>
+</head>
+<body>
+<div class="page active" id="ranking">
+  <h1>טכניון — בוקר ברידג&#x27; — 2026-12-01</h1>
+  <h2>לחץ על שם הזוג להצגת המשחקים שלו</h2>
+  <p style="text-align:center;color:#64748b">מפגשים מול חצי שולחן אינם מוצגים בדף האישי.</p>
+  <table>
+    <thead>
+      <tr>
+        <th>מקום NS</th><th>זוג</th><th>שמות</th><th>%</th>
+        <th class="gap"></th>
+        <th>מקום EW</th><th>זוג</th><th>שמות</th><th>%</th>
+      </tr>
+    </thead>
+    <tbody><tr><td>1</td><td>5</td><td><button class="link" onclick="showPage('pair-NS-5')">מוריה / שרה</button></td><td>60.00%</td><td class='gap'></td><td>1</td><td>2</td><td><button class="link" onclick="showPage('pair-EW-2')">אסתי / שוש ק</button></td><td>57.62%</td></tr><tr><td>2</td><td>4</td><td><button class="link" onclick="showPage('pair-NS-4')">מיקי / טובה</button></td><td>57.22%</td><td class='gap'></td><td>2</td><td>6</td><td><button class="link" onclick="showPage('pair-EW-6')">מיכאל / סופיה</button></td><td>54.76%</td></tr><tr><td>3</td><td>6</td><td><button class="link" onclick="showPage('pair-NS-6')">מלכה / אסתר ו</button></td><td>50.00%</td><td class='gap'></td><td>3</td><td>5</td><td><button class="link" onclick="showPage('pair-EW-5')">יונתן / ציפי</button></td><td>49.05%</td></tr><tr><td>4</td><td>3</td><td><button class="link" onclick="showPage('pair-NS-3')">אילנה / גילה</button></td><td>49.44%</td><td class='gap'></td><td>4</td><td>3</td><td><button class="link" onclick="showPage('pair-EW-3')">חוה סכנין / זלו</button></td><td>47.62%</td></tr><tr><td>5</td><td>1</td><td><button class="link" onclick="showPage('pair-NS-1')">צביקה / סטלה</button></td><td>46.67%</td><td class='gap'></td><td>5</td><td>7</td><td><button class="link" onclick="showPage('pair-EW-7')">ראיסה / טניה</button></td><td>46.67%</td></tr><tr><td>6</td><td>2</td><td><button class="link" onclick="showPage('pair-NS-2')">אלכס / ברברה</button></td><td>44.44%</td><td class='gap'></td><td>6</td><td>4</td><td><button class="link" onclick="showPage('pair-EW-4')">אירנה / שרה ש</button></td><td>44.29%</td></tr><tr><td>7</td><td>7</td><td><button class="link" onclick="showPage('pair-NS-7')">זיצה / זהבה</button></td><td>42.22%</td><td class='gap'></td><td></td><td></td><td></td><td></td></tr></tbody>
+  </table>
+</div>
+
+            <div class="page" id="pair-NS-1">
+              <button onclick="showPage('ranking')">חזרה לדירוג</button>
+              <h1>צביקה / סטלה – זוג 1 NS</h1>
+              
+                    <section class="opponent">
+                      <h3>נגד זוג 7 – ראיסה / טניה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-4')">4</button></td><td>150</td></tr><tr><td><button class="link" onclick="showPage('board-5')">5</button></td><td>650</td></tr><tr><td><button class="link" onclick="showPage('board-6')">6</button></td><td>420</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 6 – מיכאל / סופיה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-7')">7</button></td><td>-100</td></tr><tr><td><button class="link" onclick="showPage('board-8')">8</button></td><td>460</td></tr><tr><td><button class="link" onclick="showPage('board-9')">9</button></td><td>-650</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 5 – יונתן / ציפי</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-10')">10</button></td><td>130</td></tr><tr><td><button class="link" onclick="showPage('board-11')">11</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-12')">12</button></td><td>600</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 4 – אירנה / שרה ש</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-13')">13</button></td><td>650</td></tr><tr><td><button class="link" onclick="showPage('board-14')">14</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-15')">15</button></td><td>-100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 3 – חוה סכנין / זלו</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-16')">16</button></td><td>100</td></tr><tr><td><button class="link" onclick="showPage('board-17')">17</button></td><td>-110</td></tr><tr><td><button class="link" onclick="showPage('board-18')">18</button></td><td>50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 2 – אסתי / שוש ק</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-19')">19</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-20')">20</button></td><td>690</td></tr><tr><td><button class="link" onclick="showPage('board-21')">21</button></td><td>-120</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+            </div>
+            
+            <div class="page" id="pair-NS-2">
+              <button onclick="showPage('ranking')">חזרה לדירוג</button>
+              <h1>אלכס / ברברה – זוג 2 NS</h1>
+              
+                    <section class="opponent">
+                      <h3>נגד זוג 3 – חוה סכנין / זלו</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-1')">1</button></td><td>450</td></tr><tr><td><button class="link" onclick="showPage('board-2')">2</button></td><td>630</td></tr><tr><td><button class="link" onclick="showPage('board-3')">3</button></td><td>-630</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 2 – אסתי / שוש ק</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-4')">4</button></td><td>140</td></tr><tr><td><button class="link" onclick="showPage('board-5')">5</button></td><td>-100</td></tr><tr><td><button class="link" onclick="showPage('board-6')">6</button></td><td>430</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 7 – ראיסה / טניה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-10')">10</button></td><td>110</td></tr><tr><td><button class="link" onclick="showPage('board-11')">11</button></td><td>50</td></tr><tr><td><button class="link" onclick="showPage('board-12')">12</button></td><td>150</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 6 – מיכאל / סופיה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-13')">13</button></td><td>650</td></tr><tr><td><button class="link" onclick="showPage('board-14')">14</button></td><td>100</td></tr><tr><td><button class="link" onclick="showPage('board-15')">15</button></td><td>-100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 5 – יונתן / ציפי</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-16')">16</button></td><td>-100</td></tr><tr><td><button class="link" onclick="showPage('board-17')">17</button></td><td>-130</td></tr><tr><td><button class="link" onclick="showPage('board-18')">18</button></td><td>100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 4 – אירנה / שרה ש</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-19')">19</button></td><td>150</td></tr><tr><td><button class="link" onclick="showPage('board-20')">20</button></td><td>720</td></tr><tr><td><button class="link" onclick="showPage('board-21')">21</button></td><td>-150</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+            </div>
+            
+            <div class="page" id="pair-NS-3">
+              <button onclick="showPage('ranking')">חזרה לדירוג</button>
+              <h1>אילנה / גילה – זוג 3 NS</h1>
+              
+                    <section class="opponent">
+                      <h3>נגד זוג 5 – יונתן / ציפי</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-1')">1</button></td><td>430</td></tr><tr><td><button class="link" onclick="showPage('board-2')">2</button></td><td>630</td></tr><tr><td><button class="link" onclick="showPage('board-3')">3</button></td><td>100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 4 – אירנה / שרה ש</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-4')">4</button></td><td>150</td></tr><tr><td><button class="link" onclick="showPage('board-5')">5</button></td><td>620</td></tr><tr><td><button class="link" onclick="showPage('board-6')">6</button></td><td>400</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 3 – חוה סכנין / זלו</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-7')">7</button></td><td>-200</td></tr><tr><td><button class="link" onclick="showPage('board-8')">8</button></td><td>170</td></tr><tr><td><button class="link" onclick="showPage('board-9')">9</button></td><td>-50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 2 – אסתי / שוש ק</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-10')">10</button></td><td>-100</td></tr><tr><td><button class="link" onclick="showPage('board-11')">11</button></td><td>150</td></tr><tr><td><button class="link" onclick="showPage('board-12')">12</button></td><td>90</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 7 – ראיסה / טניה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-16')">16</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-17')">17</button></td><td>50</td></tr><tr><td><button class="link" onclick="showPage('board-18')">18</button></td><td>100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 6 – מיכאל / סופיה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-19')">19</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-20')">20</button></td><td>710</td></tr><tr><td><button class="link" onclick="showPage('board-21')">21</button></td><td>50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+            </div>
+            
+            <div class="page" id="pair-NS-4">
+              <button onclick="showPage('ranking')">חזרה לדירוג</button>
+              <h1>מיקי / טובה – זוג 4 NS</h1>
+              
+                    <section class="opponent">
+                      <h3>נגד זוג 7 – ראיסה / טניה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-1')">1</button></td><td>420</td></tr><tr><td><button class="link" onclick="showPage('board-2')">2</button></td><td>660</td></tr><tr><td><button class="link" onclick="showPage('board-3')">3</button></td><td>-120</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 6 – מיכאל / סופיה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-4')">4</button></td><td>100</td></tr><tr><td><button class="link" onclick="showPage('board-5')">5</button></td><td>-400</td></tr><tr><td><button class="link" onclick="showPage('board-6')">6</button></td><td>400</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 5 – יונתן / ציפי</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-7')">7</button></td><td>630</td></tr><tr><td><button class="link" onclick="showPage('board-8')">8</button></td><td>520</td></tr><tr><td><button class="link" onclick="showPage('board-9')">9</button></td><td>-100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 4 – אירנה / שרה ש</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-10')">10</button></td><td>800</td></tr><tr><td><button class="link" onclick="showPage('board-11')">11</button></td><td>170</td></tr><tr><td><button class="link" onclick="showPage('board-12')">12</button></td><td>600</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 3 – חוה סכנין / זלו</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-13')">13</button></td><td>650</td></tr><tr><td><button class="link" onclick="showPage('board-14')">14</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-15')">15</button></td><td>210</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 2 – אסתי / שוש ק</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-16')">16</button></td><td>-90</td></tr><tr><td><button class="link" onclick="showPage('board-17')">17</button></td><td>50</td></tr><tr><td><button class="link" onclick="showPage('board-18')">18</button></td><td>50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+            </div>
+            
+            <div class="page" id="pair-NS-5">
+              <button onclick="showPage('ranking')">חזרה לדירוג</button>
+              <h1>מוריה / שרה – זוג 5 NS</h1>
+              
+                    <section class="opponent">
+                      <h3>נגד זוג 2 – אסתי / שוש ק</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-1')">1</button></td><td>400</td></tr><tr><td><button class="link" onclick="showPage('board-2')">2</button></td><td>660</td></tr><tr><td><button class="link" onclick="showPage('board-3')">3</button></td><td>200</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 7 – ראיסה / טניה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-7')">7</button></td><td>620</td></tr><tr><td><button class="link" onclick="showPage('board-8')">8</button></td><td>190</td></tr><tr><td><button class="link" onclick="showPage('board-9')">9</button></td><td>-100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 6 – מיכאל / סופיה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-10')">10</button></td><td>200</td></tr><tr><td><button class="link" onclick="showPage('board-11')">11</button></td><td>420</td></tr><tr><td><button class="link" onclick="showPage('board-12')">12</button></td><td>150</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 5 – יונתן / ציפי</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-13')">13</button></td><td>650</td></tr><tr><td><button class="link" onclick="showPage('board-14')">14</button></td><td>90</td></tr><tr><td><button class="link" onclick="showPage('board-15')">15</button></td><td>140</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 4 – אירנה / שרה ש</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-16')">16</button></td><td>-90</td></tr><tr><td><button class="link" onclick="showPage('board-17')">17</button></td><td>-110</td></tr><tr><td><button class="link" onclick="showPage('board-18')">18</button></td><td>50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 3 – חוה סכנין / זלו</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-19')">19</button></td><td>430</td></tr><tr><td><button class="link" onclick="showPage('board-20')">20</button></td><td>710</td></tr><tr><td><button class="link" onclick="showPage('board-21')">21</button></td><td>50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+            </div>
+            
+            <div class="page" id="pair-NS-6">
+              <button onclick="showPage('ranking')">חזרה לדירוג</button>
+              <h1>מלכה / אסתר ו – זוג 6 NS</h1>
+              
+                    <section class="opponent">
+                      <h3>נגד זוג 4 – אירנה / שרה ש</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-1')">1</button></td><td>420</td></tr><tr><td><button class="link" onclick="showPage('board-2')">2</button></td><td>690</td></tr><tr><td><button class="link" onclick="showPage('board-3')">3</button></td><td>100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 3 – חוה סכנין / זלו</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-4')">4</button></td><td>-100</td></tr><tr><td><button class="link" onclick="showPage('board-5')">5</button></td><td>100</td></tr><tr><td><button class="link" onclick="showPage('board-6')">6</button></td><td>430</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 2 – אסתי / שוש ק</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-7')">7</button></td><td>-200</td></tr><tr><td><button class="link" onclick="showPage('board-8')">8</button></td><td>420</td></tr><tr><td><button class="link" onclick="showPage('board-9')">9</button></td><td>100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 7 – ראיסה / טניה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-13')">13</button></td><td>-140</td></tr><tr><td><button class="link" onclick="showPage('board-14')">14</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-15')">15</button></td><td>140</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 6 – מיכאל / סופיה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-16')">16</button></td><td>-90</td></tr><tr><td><button class="link" onclick="showPage('board-17')">17</button></td><td>100</td></tr><tr><td><button class="link" onclick="showPage('board-18')">18</button></td><td>50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 5 – יונתן / ציפי</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-19')">19</button></td><td>460</td></tr><tr><td><button class="link" onclick="showPage('board-20')">20</button></td><td>680</td></tr><tr><td><button class="link" onclick="showPage('board-21')">21</button></td><td>-400</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+            </div>
+            
+            <div class="page" id="pair-NS-7">
+              <button onclick="showPage('ranking')">חזרה לדירוג</button>
+              <h1>זיצה / זהבה – זוג 7 NS</h1>
+              
+                    <section class="opponent">
+                      <h3>נגד זוג 6 – מיכאל / סופיה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-1')">1</button></td><td>400</td></tr><tr><td><button class="link" onclick="showPage('board-2')">2</button></td><td>630</td></tr><tr><td><button class="link" onclick="showPage('board-3')">3</button></td><td>-150</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 5 – יונתן / ציפי</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-4')">4</button></td><td>-100</td></tr><tr><td><button class="link" onclick="showPage('board-5')">5</button></td><td>100</td></tr><tr><td><button class="link" onclick="showPage('board-6')">6</button></td><td>430</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 4 – אירנה / שרה ש</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-7')">7</button></td><td>620</td></tr><tr><td><button class="link" onclick="showPage('board-8')">8</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-9')">9</button></td><td>-50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 3 – חוה סכנין / זלו</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-10')">10</button></td><td>130</td></tr><tr><td><button class="link" onclick="showPage('board-11')">11</button></td><td>400</td></tr><tr><td><button class="link" onclick="showPage('board-12')">12</button></td><td>130</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 2 – אסתי / שוש ק</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-13')">13</button></td><td>650</td></tr><tr><td><button class="link" onclick="showPage('board-14')">14</button></td><td>-150</td></tr><tr><td><button class="link" onclick="showPage('board-15')">15</button></td><td>140</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 7 – ראיסה / טניה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-19')">19</button></td><td>150</td></tr><tr><td><button class="link" onclick="showPage('board-20')">20</button></td><td>710</td></tr><tr><td><button class="link" onclick="showPage('board-21')">21</button></td><td>-120</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+            </div>
+            
+            <div class="page" id="pair-EW-2">
+              <button onclick="showPage('ranking')">חזרה לדירוג</button>
+              <h1>אסתי / שוש ק – זוג 2 EW</h1>
+              
+                    <section class="opponent">
+                      <h3>נגד זוג 5 – מוריה / שרה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-1')">1</button></td><td>400</td></tr><tr><td><button class="link" onclick="showPage('board-2')">2</button></td><td>660</td></tr><tr><td><button class="link" onclick="showPage('board-3')">3</button></td><td>200</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 2 – אלכס / ברברה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-4')">4</button></td><td>140</td></tr><tr><td><button class="link" onclick="showPage('board-5')">5</button></td><td>-100</td></tr><tr><td><button class="link" onclick="showPage('board-6')">6</button></td><td>430</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 6 – מלכה / אסתר ו</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-7')">7</button></td><td>-200</td></tr><tr><td><button class="link" onclick="showPage('board-8')">8</button></td><td>420</td></tr><tr><td><button class="link" onclick="showPage('board-9')">9</button></td><td>100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 3 – אילנה / גילה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-10')">10</button></td><td>-100</td></tr><tr><td><button class="link" onclick="showPage('board-11')">11</button></td><td>150</td></tr><tr><td><button class="link" onclick="showPage('board-12')">12</button></td><td>90</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 7 – זיצה / זהבה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-13')">13</button></td><td>650</td></tr><tr><td><button class="link" onclick="showPage('board-14')">14</button></td><td>-150</td></tr><tr><td><button class="link" onclick="showPage('board-15')">15</button></td><td>140</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 4 – מיקי / טובה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-16')">16</button></td><td>-90</td></tr><tr><td><button class="link" onclick="showPage('board-17')">17</button></td><td>50</td></tr><tr><td><button class="link" onclick="showPage('board-18')">18</button></td><td>50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 1 – צביקה / סטלה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-19')">19</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-20')">20</button></td><td>690</td></tr><tr><td><button class="link" onclick="showPage('board-21')">21</button></td><td>-120</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+            </div>
+            
+            <div class="page" id="pair-EW-3">
+              <button onclick="showPage('ranking')">חזרה לדירוג</button>
+              <h1>חוה סכנין / זלו – זוג 3 EW</h1>
+              
+                    <section class="opponent">
+                      <h3>נגד זוג 2 – אלכס / ברברה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-1')">1</button></td><td>450</td></tr><tr><td><button class="link" onclick="showPage('board-2')">2</button></td><td>630</td></tr><tr><td><button class="link" onclick="showPage('board-3')">3</button></td><td>-630</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 6 – מלכה / אסתר ו</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-4')">4</button></td><td>-100</td></tr><tr><td><button class="link" onclick="showPage('board-5')">5</button></td><td>100</td></tr><tr><td><button class="link" onclick="showPage('board-6')">6</button></td><td>430</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 3 – אילנה / גילה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-7')">7</button></td><td>-200</td></tr><tr><td><button class="link" onclick="showPage('board-8')">8</button></td><td>170</td></tr><tr><td><button class="link" onclick="showPage('board-9')">9</button></td><td>-50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 7 – זיצה / זהבה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-10')">10</button></td><td>130</td></tr><tr><td><button class="link" onclick="showPage('board-11')">11</button></td><td>400</td></tr><tr><td><button class="link" onclick="showPage('board-12')">12</button></td><td>130</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 4 – מיקי / טובה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-13')">13</button></td><td>650</td></tr><tr><td><button class="link" onclick="showPage('board-14')">14</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-15')">15</button></td><td>210</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 1 – צביקה / סטלה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-16')">16</button></td><td>100</td></tr><tr><td><button class="link" onclick="showPage('board-17')">17</button></td><td>-110</td></tr><tr><td><button class="link" onclick="showPage('board-18')">18</button></td><td>50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 5 – מוריה / שרה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-19')">19</button></td><td>430</td></tr><tr><td><button class="link" onclick="showPage('board-20')">20</button></td><td>710</td></tr><tr><td><button class="link" onclick="showPage('board-21')">21</button></td><td>50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+            </div>
+            
+            <div class="page" id="pair-EW-4">
+              <button onclick="showPage('ranking')">חזרה לדירוג</button>
+              <h1>אירנה / שרה ש – זוג 4 EW</h1>
+              
+                    <section class="opponent">
+                      <h3>נגד זוג 6 – מלכה / אסתר ו</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-1')">1</button></td><td>420</td></tr><tr><td><button class="link" onclick="showPage('board-2')">2</button></td><td>690</td></tr><tr><td><button class="link" onclick="showPage('board-3')">3</button></td><td>100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 3 – אילנה / גילה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-4')">4</button></td><td>150</td></tr><tr><td><button class="link" onclick="showPage('board-5')">5</button></td><td>620</td></tr><tr><td><button class="link" onclick="showPage('board-6')">6</button></td><td>400</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 7 – זיצה / זהבה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-7')">7</button></td><td>620</td></tr><tr><td><button class="link" onclick="showPage('board-8')">8</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-9')">9</button></td><td>-50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 4 – מיקי / טובה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-10')">10</button></td><td>800</td></tr><tr><td><button class="link" onclick="showPage('board-11')">11</button></td><td>170</td></tr><tr><td><button class="link" onclick="showPage('board-12')">12</button></td><td>600</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 1 – צביקה / סטלה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-13')">13</button></td><td>650</td></tr><tr><td><button class="link" onclick="showPage('board-14')">14</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-15')">15</button></td><td>-100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 5 – מוריה / שרה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-16')">16</button></td><td>-90</td></tr><tr><td><button class="link" onclick="showPage('board-17')">17</button></td><td>-110</td></tr><tr><td><button class="link" onclick="showPage('board-18')">18</button></td><td>50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 2 – אלכס / ברברה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-19')">19</button></td><td>150</td></tr><tr><td><button class="link" onclick="showPage('board-20')">20</button></td><td>720</td></tr><tr><td><button class="link" onclick="showPage('board-21')">21</button></td><td>-150</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+            </div>
+            
+            <div class="page" id="pair-EW-5">
+              <button onclick="showPage('ranking')">חזרה לדירוג</button>
+              <h1>יונתן / ציפי – זוג 5 EW</h1>
+              
+                    <section class="opponent">
+                      <h3>נגד זוג 3 – אילנה / גילה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-1')">1</button></td><td>430</td></tr><tr><td><button class="link" onclick="showPage('board-2')">2</button></td><td>630</td></tr><tr><td><button class="link" onclick="showPage('board-3')">3</button></td><td>100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 7 – זיצה / זהבה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-4')">4</button></td><td>-100</td></tr><tr><td><button class="link" onclick="showPage('board-5')">5</button></td><td>100</td></tr><tr><td><button class="link" onclick="showPage('board-6')">6</button></td><td>430</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 4 – מיקי / טובה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-7')">7</button></td><td>630</td></tr><tr><td><button class="link" onclick="showPage('board-8')">8</button></td><td>520</td></tr><tr><td><button class="link" onclick="showPage('board-9')">9</button></td><td>-100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 1 – צביקה / סטלה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-10')">10</button></td><td>130</td></tr><tr><td><button class="link" onclick="showPage('board-11')">11</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-12')">12</button></td><td>600</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 5 – מוריה / שרה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-13')">13</button></td><td>650</td></tr><tr><td><button class="link" onclick="showPage('board-14')">14</button></td><td>90</td></tr><tr><td><button class="link" onclick="showPage('board-15')">15</button></td><td>140</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 2 – אלכס / ברברה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-16')">16</button></td><td>-100</td></tr><tr><td><button class="link" onclick="showPage('board-17')">17</button></td><td>-130</td></tr><tr><td><button class="link" onclick="showPage('board-18')">18</button></td><td>100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 6 – מלכה / אסתר ו</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-19')">19</button></td><td>460</td></tr><tr><td><button class="link" onclick="showPage('board-20')">20</button></td><td>680</td></tr><tr><td><button class="link" onclick="showPage('board-21')">21</button></td><td>-400</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+            </div>
+            
+            <div class="page" id="pair-EW-6">
+              <button onclick="showPage('ranking')">חזרה לדירוג</button>
+              <h1>מיכאל / סופיה – זוג 6 EW</h1>
+              
+                    <section class="opponent">
+                      <h3>נגד זוג 7 – זיצה / זהבה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-1')">1</button></td><td>400</td></tr><tr><td><button class="link" onclick="showPage('board-2')">2</button></td><td>630</td></tr><tr><td><button class="link" onclick="showPage('board-3')">3</button></td><td>-150</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 4 – מיקי / טובה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-4')">4</button></td><td>100</td></tr><tr><td><button class="link" onclick="showPage('board-5')">5</button></td><td>-400</td></tr><tr><td><button class="link" onclick="showPage('board-6')">6</button></td><td>400</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 1 – צביקה / סטלה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-7')">7</button></td><td>-100</td></tr><tr><td><button class="link" onclick="showPage('board-8')">8</button></td><td>460</td></tr><tr><td><button class="link" onclick="showPage('board-9')">9</button></td><td>-650</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 5 – מוריה / שרה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-10')">10</button></td><td>200</td></tr><tr><td><button class="link" onclick="showPage('board-11')">11</button></td><td>420</td></tr><tr><td><button class="link" onclick="showPage('board-12')">12</button></td><td>150</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 2 – אלכס / ברברה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-13')">13</button></td><td>650</td></tr><tr><td><button class="link" onclick="showPage('board-14')">14</button></td><td>100</td></tr><tr><td><button class="link" onclick="showPage('board-15')">15</button></td><td>-100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 6 – מלכה / אסתר ו</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-16')">16</button></td><td>-90</td></tr><tr><td><button class="link" onclick="showPage('board-17')">17</button></td><td>100</td></tr><tr><td><button class="link" onclick="showPage('board-18')">18</button></td><td>50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 3 – אילנה / גילה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-19')">19</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-20')">20</button></td><td>710</td></tr><tr><td><button class="link" onclick="showPage('board-21')">21</button></td><td>50</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+            </div>
+            
+            <div class="page" id="pair-EW-7">
+              <button onclick="showPage('ranking')">חזרה לדירוג</button>
+              <h1>ראיסה / טניה – זוג 7 EW</h1>
+              
+                    <section class="opponent">
+                      <h3>נגד זוג 4 – מיקי / טובה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-1')">1</button></td><td>420</td></tr><tr><td><button class="link" onclick="showPage('board-2')">2</button></td><td>660</td></tr><tr><td><button class="link" onclick="showPage('board-3')">3</button></td><td>-120</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 1 – צביקה / סטלה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-4')">4</button></td><td>150</td></tr><tr><td><button class="link" onclick="showPage('board-5')">5</button></td><td>650</td></tr><tr><td><button class="link" onclick="showPage('board-6')">6</button></td><td>420</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 5 – מוריה / שרה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-7')">7</button></td><td>620</td></tr><tr><td><button class="link" onclick="showPage('board-8')">8</button></td><td>190</td></tr><tr><td><button class="link" onclick="showPage('board-9')">9</button></td><td>-100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 2 – אלכס / ברברה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-10')">10</button></td><td>110</td></tr><tr><td><button class="link" onclick="showPage('board-11')">11</button></td><td>50</td></tr><tr><td><button class="link" onclick="showPage('board-12')">12</button></td><td>150</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 6 – מלכה / אסתר ו</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-13')">13</button></td><td>-140</td></tr><tr><td><button class="link" onclick="showPage('board-14')">14</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-15')">15</button></td><td>140</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 3 – אילנה / גילה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-16')">16</button></td><td>-50</td></tr><tr><td><button class="link" onclick="showPage('board-17')">17</button></td><td>50</td></tr><tr><td><button class="link" onclick="showPage('board-18')">18</button></td><td>100</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+                    <section class="opponent">
+                      <h3>נגד זוג 7 – זיצה / זהבה</h3>
+                      <table>
+                        <thead><tr><th>בורד</th><th>תוצאה</th></tr></thead>
+                        <tbody><tr><td><button class="link" onclick="showPage('board-19')">19</button></td><td>150</td></tr><tr><td><button class="link" onclick="showPage('board-20')">20</button></td><td>710</td></tr><tr><td><button class="link" onclick="showPage('board-21')">21</button></td><td>-120</td></tr></tbody>
+                      </table>
+                    </section>
+                    
+            </div>
+            
+
+                <div class="page" id="board-1">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 1</h1>
+                  <p class="meta">
+                    מחלק: צפון
+                    &nbsp; | &nbsp;
+                    פגיעות: אין
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> AQT65</div><div><b>♥</b> AQ9</div><div><b>♦</b> KQT7</div><div><b>♣</b> 4</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> 72</div><div><b>♥</b> 7</div><div><b>♦</b> 986432</div><div><b>♣</b> QT75</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> J843</div><div><b>♥</b> J862</div><div><b>♦</b> J</div><div><b>♣</b> AKJ6</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> K9</div><div><b>♥</b> KT543</div><div><b>♦</b> A5</div><div><b>♣</b> 9832</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-2">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 2</h1>
+                  <p class="meta">
+                    מחלק: מזרח
+                    &nbsp; | &nbsp;
+                    פגיעות: צפון–דרום
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> J64</div><div><b>♥</b> T76</div><div><b>♦</b> A3</div><div><b>♣</b> AK952</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> T982</div><div><b>♥</b> QJ53</div><div><b>♦</b> 962</div><div><b>♣</b> 87</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> Q75</div><div><b>♥</b> A842</div><div><b>♦</b> Q854</div><div><b>♣</b> 43</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> AK3</div><div><b>♥</b> K9</div><div><b>♦</b> KJT7</div><div><b>♣</b> QJT6</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-3">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 3</h1>
+                  <p class="meta">
+                    מחלק: דרום
+                    &nbsp; | &nbsp;
+                    פגיעות: מזרח–מערב
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> QJ843</div><div><b>♥</b> 83</div><div><b>♦</b> Q95</div><div><b>♣</b> Q82</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> 2</div><div><b>♥</b> AJ762</div><div><b>♦</b> A73</div><div><b>♣</b> AKT9</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> AKT97</div><div><b>♥</b> Q</div><div><b>♦</b> J82</div><div><b>♣</b> J654</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> 65</div><div><b>♥</b> KT954</div><div><b>♦</b> KT64</div><div><b>♣</b> 73</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-4">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 4</h1>
+                  <p class="meta">
+                    מחלק: מערב
+                    &nbsp; | &nbsp;
+                    פגיעות: כולם
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> J873</div><div><b>♥</b> T6</div><div><b>♦</b> QJ42</div><div><b>♣</b> J42</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> K94</div><div><b>♥</b> A8</div><div><b>♦</b> T9875</div><div><b>♣</b> 873</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> T5</div><div><b>♥</b> Q9543</div><div><b>♦</b> K6</div><div><b>♣</b> AQ95</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> AQ62</div><div><b>♥</b> KJ72</div><div><b>♦</b> A3</div><div><b>♣</b> KT6</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-5">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 5</h1>
+                  <p class="meta">
+                    מחלק: צפון
+                    &nbsp; | &nbsp;
+                    פגיעות: צפון–דרום
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> AKQ3</div><div><b>♥</b> AK9765</div><div><b>♦</b> —</div><div><b>♣</b> A43</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> 92</div><div><b>♥</b> Q</div><div><b>♦</b> AKQT9632</div><div><b>♣</b> K5</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> 874</div><div><b>♥</b> J842</div><div><b>♦</b> J75</div><div><b>♣</b> Q82</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> JT65</div><div><b>♥</b> T3</div><div><b>♦</b> 84</div><div><b>♣</b> JT976</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-6">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 6</h1>
+                  <p class="meta">
+                    מחלק: מזרח
+                    &nbsp; | &nbsp;
+                    פגיעות: מזרח–מערב
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> A92</div><div><b>♥</b> 6</div><div><b>♦</b> K9873</div><div><b>♣</b> AK75</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> J87653</div><div><b>♥</b> T9</div><div><b>♦</b> 6</div><div><b>♣</b> QJ86</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> KQT</div><div><b>♥</b> K8543</div><div><b>♦</b> 542</div><div><b>♣</b> T9</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> 4</div><div><b>♥</b> AQJ72</div><div><b>♦</b> AQJT</div><div><b>♣</b> 432</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-7">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 7</h1>
+                  <p class="meta">
+                    מחלק: דרום
+                    &nbsp; | &nbsp;
+                    פגיעות: כולם
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> JT5</div><div><b>♥</b> T64</div><div><b>♦</b> 2</div><div><b>♣</b> KQJT42</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> 97643</div><div><b>♥</b> 53</div><div><b>♦</b> QT64</div><div><b>♣</b> A7</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> KQ2</div><div><b>♥</b> Q82</div><div><b>♦</b> A87</div><div><b>♣</b> 8653</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> A8</div><div><b>♥</b> AKJ97</div><div><b>♦</b> KJ953</div><div><b>♣</b> 9</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-8">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 8</h1>
+                  <p class="meta">
+                    מחלק: מערב
+                    &nbsp; | &nbsp;
+                    פגיעות: אין
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> KT76</div><div><b>♥</b> AT5</div><div><b>♦</b> K96</div><div><b>♣</b> K42</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> 83</div><div><b>♥</b> K964</div><div><b>♦</b> T5</div><div><b>♣</b> Q9873</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> Q952</div><div><b>♥</b> Q8732</div><div><b>♦</b> Q2</div><div><b>♣</b> J5</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> AJ4</div><div><b>♥</b> J</div><div><b>♦</b> AJ8743</div><div><b>♣</b> AT6</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-9">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 9</h1>
+                  <p class="meta">
+                    מחלק: צפון
+                    &nbsp; | &nbsp;
+                    פגיעות: מזרח–מערב
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> T</div><div><b>♥</b> JT</div><div><b>♦</b> AJ8742</div><div><b>♣</b> KQ74</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> AKJ52</div><div><b>♥</b> A98432</div><div><b>♦</b> —</div><div><b>♣</b> 92</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> 843</div><div><b>♥</b> K65</div><div><b>♦</b> 96</div><div><b>♣</b> AT853</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> Q976</div><div><b>♥</b> Q7</div><div><b>♦</b> KQT53</div><div><b>♣</b> J6</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-10">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 10</h1>
+                  <p class="meta">
+                    מחלק: מזרח
+                    &nbsp; | &nbsp;
+                    פגיעות: כולם
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> K985</div><div><b>♥</b> QJ53</div><div><b>♦</b> K3</div><div><b>♣</b> AT6</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> AJ</div><div><b>♥</b> T987</div><div><b>♦</b> AJT8</div><div><b>♣</b> J92</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> Q42</div><div><b>♥</b> A642</div><div><b>♦</b> 97642</div><div><b>♣</b> 4</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> T763</div><div><b>♥</b> K</div><div><b>♦</b> Q5</div><div><b>♣</b> KQ8753</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-11">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 11</h1>
+                  <p class="meta">
+                    מחלק: דרום
+                    &nbsp; | &nbsp;
+                    פגיעות: אין
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> 42</div><div><b>♥</b> A84</div><div><b>♦</b> 93</div><div><b>♣</b> AJT985</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> QJ953</div><div><b>♥</b> QT962</div><div><b>♦</b> 7</div><div><b>♣</b> Q7</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> AT876</div><div><b>♥</b> J7</div><div><b>♦</b> T54</div><div><b>♣</b> K32</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> K</div><div><b>♥</b> K53</div><div><b>♦</b> AKQJ862</div><div><b>♣</b> 64</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-12">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 12</h1>
+                  <p class="meta">
+                    מחלק: מערב
+                    &nbsp; | &nbsp;
+                    פגיעות: צפון–דרום
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> A6</div><div><b>♥</b> KQ</div><div><b>♦</b> QT732</div><div><b>♣</b> T842</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> QT854</div><div><b>♥</b> T963</div><div><b>♦</b> 984</div><div><b>♣</b> A</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> KJ3</div><div><b>♥</b> 8752</div><div><b>♦</b> K5</div><div><b>♣</b> K965</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> 972</div><div><b>♥</b> AJ4</div><div><b>♦</b> AJ6</div><div><b>♣</b> QJ73</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-13">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 13</h1>
+                  <p class="meta">
+                    מחלק: צפון
+                    &nbsp; | &nbsp;
+                    פגיעות: כולם
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> QJT73</div><div><b>♥</b> 84</div><div><b>♦</b> AJ</div><div><b>♣</b> QJ98</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> K</div><div><b>♥</b> 762</div><div><b>♦</b> T9862</div><div><b>♣</b> 7653</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> 5</div><div><b>♥</b> AKQJ53</div><div><b>♦</b> KQ754</div><div><b>♣</b> T</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> A98642</div><div><b>♥</b> T9</div><div><b>♦</b> 3</div><div><b>♣</b> AK42</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-14">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 14</h1>
+                  <p class="meta">
+                    מחלק: מזרח
+                    &nbsp; | &nbsp;
+                    פגיעות: אין
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> Q43</div><div><b>♥</b> AJ</div><div><b>♦</b> J9875</div><div><b>♣</b> J87</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> K62</div><div><b>♥</b> T9852</div><div><b>♦</b> AK3</div><div><b>♣</b> 65</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> T975</div><div><b>♥</b> K74</div><div><b>♦</b> T</div><div><b>♣</b> AQ932</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> AJ8</div><div><b>♥</b> Q63</div><div><b>♦</b> Q642</div><div><b>♣</b> KT4</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-15">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 15</h1>
+                  <p class="meta">
+                    מחלק: דרום
+                    &nbsp; | &nbsp;
+                    פגיעות: צפון–דרום
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> AKQ</div><div><b>♥</b> Q87</div><div><b>♦</b> 972</div><div><b>♣</b> AJ95</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> JT942</div><div><b>♥</b> 54</div><div><b>♦</b> AQJ5</div><div><b>♣</b> T7</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> 75</div><div><b>♥</b> K92</div><div><b>♦</b> KT3</div><div><b>♣</b> K6432</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> 863</div><div><b>♥</b> AJT63</div><div><b>♦</b> 864</div><div><b>♣</b> Q8</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-16">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 16</h1>
+                  <p class="meta">
+                    מחלק: מערב
+                    &nbsp; | &nbsp;
+                    פגיעות: מזרח–מערב
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> AQ85</div><div><b>♥</b> Q2</div><div><b>♦</b> QT65</div><div><b>♣</b> Q74</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> KJT7</div><div><b>♥</b> AK3</div><div><b>♦</b> K87</div><div><b>♣</b> 952</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> 63</div><div><b>♥</b> 9754</div><div><b>♦</b> AJ42</div><div><b>♣</b> A86</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> 942</div><div><b>♥</b> JT86</div><div><b>♦</b> 93</div><div><b>♣</b> KJT3</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-17">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 17</h1>
+                  <p class="meta">
+                    מחלק: צפון
+                    &nbsp; | &nbsp;
+                    פגיעות: אין
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> A763</div><div><b>♥</b> T874</div><div><b>♦</b> 8</div><div><b>♣</b> KT65</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> KQ4</div><div><b>♥</b> A</div><div><b>♦</b> K97652</div><div><b>♣</b> Q84</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> J5</div><div><b>♥</b> KJ653</div><div><b>♦</b> AJT</div><div><b>♣</b> 932</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> T982</div><div><b>♥</b> Q92</div><div><b>♦</b> Q43</div><div><b>♣</b> AJ7</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-18">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 18</h1>
+                  <p class="meta">
+                    מחלק: מזרח
+                    &nbsp; | &nbsp;
+                    פגיעות: צפון–דרום
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> Q542</div><div><b>♥</b> A</div><div><b>♦</b> KQ42</div><div><b>♣</b> AK43</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> KJT97</div><div><b>♥</b> 43</div><div><b>♦</b> T96</div><div><b>♣</b> QT2</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> 3</div><div><b>♥</b> KQJT86</div><div><b>♦</b> A83</div><div><b>♣</b> J76</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> A86</div><div><b>♥</b> 9752</div><div><b>♦</b> J75</div><div><b>♣</b> 985</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-19">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 19</h1>
+                  <p class="meta">
+                    מחלק: דרום
+                    &nbsp; | &nbsp;
+                    פגיעות: מזרח–מערב
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> K8</div><div><b>♥</b> T82</div><div><b>♦</b> JT95</div><div><b>♣</b> A873</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> J92</div><div><b>♥</b> AQ754</div><div><b>♦</b> 832</div><div><b>♣</b> 64</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> QT754</div><div><b>♥</b> 6</div><div><b>♦</b> Q76</div><div><b>♣</b> QJ95</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> A63</div><div><b>♥</b> KJ93</div><div><b>♦</b> AK4</div><div><b>♣</b> KT2</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-20">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 20</h1>
+                  <p class="meta">
+                    מחלק: מערב
+                    &nbsp; | &nbsp;
+                    פגיעות: כולם
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> KQ75</div><div><b>♥</b> AK</div><div><b>♦</b> KQT86</div><div><b>♣</b> T6</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> JT3</div><div><b>♥</b> JT8732</div><div><b>♦</b> —</div><div><b>♣</b> 7532</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> 82</div><div><b>♥</b> 9</div><div><b>♦</b> 97542</div><div><b>♣</b> AQJ84</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> A964</div><div><b>♥</b> Q654</div><div><b>♦</b> AJ3</div><div><b>♣</b> K9</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-21">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 21</h1>
+                  <p class="meta">
+                    מחלק: צפון
+                    &nbsp; | &nbsp;
+                    פגיעות: צפון–דרום
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> A97</div><div><b>♥</b> A62</div><div><b>♦</b> J62</div><div><b>♣</b> T632</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> 32</div><div><b>♥</b> J983</div><div><b>♦</b> AQ98</div><div><b>♣</b> K95</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> KJT85</div><div><b>♥</b> KT</div><div><b>♦</b> KT54</div><div><b>♣</b> A7</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> Q64</div><div><b>♥</b> Q754</div><div><b>♦</b> 73</div><div><b>♣</b> QJ84</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-22">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 22</h1>
+                  <p class="meta">
+                    מחלק: מזרח
+                    &nbsp; | &nbsp;
+                    פגיעות: מזרח–מערב
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> QJ73</div><div><b>♥</b> T8</div><div><b>♦</b> KT53</div><div><b>♣</b> 632</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> 8652</div><div><b>♥</b> J52</div><div><b>♦</b> Q974</div><div><b>♣</b> 95</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> K9</div><div><b>♥</b> K9</div><div><b>♦</b> J8</div><div><b>♣</b> KQJT874</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> AT4</div><div><b>♥</b> AQ7643</div><div><b>♦</b> A62</div><div><b>♣</b> A</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-23">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 23</h1>
+                  <p class="meta">
+                    מחלק: דרום
+                    &nbsp; | &nbsp;
+                    פגיעות: כולם
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> QJ74</div><div><b>♥</b> K976</div><div><b>♦</b> AT2</div><div><b>♣</b> K7</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> AKT</div><div><b>♥</b> 42</div><div><b>♦</b> KQJ875</div><div><b>♣</b> 64</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> 9653</div><div><b>♥</b> AQ83</div><div><b>♦</b> 64</div><div><b>♣</b> AJ5</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> 82</div><div><b>♥</b> JT5</div><div><b>♦</b> 93</div><div><b>♣</b> QT9832</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-24">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 24</h1>
+                  <p class="meta">
+                    מחלק: מערב
+                    &nbsp; | &nbsp;
+                    פגיעות: אין
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> 982</div><div><b>♥</b> T74</div><div><b>♦</b> K976</div><div><b>♣</b> A52</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> T4</div><div><b>♥</b> K932</div><div><b>♦</b> J85</div><div><b>♣</b> KQJ3</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> K65</div><div><b>♥</b> AQ85</div><div><b>♦</b> AQ</div><div><b>♣</b> 9764</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> AQJ73</div><div><b>♥</b> J6</div><div><b>♦</b> T432</div><div><b>♣</b> T8</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-25">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 25</h1>
+                  <p class="meta">
+                    מחלק: צפון
+                    &nbsp; | &nbsp;
+                    פגיעות: מזרח–מערב
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> A864</div><div><b>♥</b> 2</div><div><b>♦</b> 765</div><div><b>♣</b> KQ865</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> 73</div><div><b>♥</b> AKQ75</div><div><b>♦</b> A8</div><div><b>♣</b> AJ72</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> KQ5</div><div><b>♥</b> J9863</div><div><b>♦</b> T932</div><div><b>♣</b> 9</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> JT92</div><div><b>♥</b> T4</div><div><b>♦</b> KQJ4</div><div><b>♣</b> T43</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-26">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 26</h1>
+                  <p class="meta">
+                    מחלק: מזרח
+                    &nbsp; | &nbsp;
+                    פגיעות: כולם
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> JT852</div><div><b>♥</b> 65</div><div><b>♦</b> K7</div><div><b>♣</b> QJ83</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> 76</div><div><b>♥</b> AT82</div><div><b>♦</b> A652</div><div><b>♣</b> AT7</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> AK94</div><div><b>♥</b> KQJ97</div><div><b>♦</b> Q3</div><div><b>♣</b> 54</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> Q3</div><div><b>♥</b> 43</div><div><b>♦</b> JT984</div><div><b>♣</b> K962</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-27">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 27</h1>
+                  <p class="meta">
+                    מחלק: דרום
+                    &nbsp; | &nbsp;
+                    פגיעות: אין
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> JT73</div><div><b>♥</b> 753</div><div><b>♦</b> A5</div><div><b>♣</b> QT75</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> Q962</div><div><b>♥</b> KJ92</div><div><b>♦</b> 9</div><div><b>♣</b> AK43</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> AK8</div><div><b>♥</b> 864</div><div><b>♦</b> 742</div><div><b>♣</b> J962</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> 54</div><div><b>♥</b> AQT</div><div><b>♦</b> KQJT863</div><div><b>♣</b> 8</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-28">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 28</h1>
+                  <p class="meta">
+                    מחלק: מערב
+                    &nbsp; | &nbsp;
+                    פגיעות: צפון–דרום
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> 84</div><div><b>♥</b> K8643</div><div><b>♦</b> K</div><div><b>♣</b> KQJ95</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> AT62</div><div><b>♥</b> AJT9</div><div><b>♦</b> 963</div><div><b>♣</b> T8</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> KQJ</div><div><b>♥</b> Q2</div><div><b>♦</b> QJ875</div><div><b>♣</b> 742</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> 9753</div><div><b>♥</b> 75</div><div><b>♦</b> AT42</div><div><b>♣</b> A63</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-29">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 29</h1>
+                  <p class="meta">
+                    מחלק: צפון
+                    &nbsp; | &nbsp;
+                    פגיעות: כולם
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> Q9653</div><div><b>♥</b> T652</div><div><b>♦</b> J95</div><div><b>♣</b> 3</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> JT8</div><div><b>♥</b> K93</div><div><b>♦</b> KT762</div><div><b>♣</b> KT</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> K7</div><div><b>♥</b> QJ7</div><div><b>♦</b> AQ43</div><div><b>♣</b> 9874</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> A42</div><div><b>♥</b> A84</div><div><b>♦</b> 8</div><div><b>♣</b> AQJ652</div></div>
+                  </div>
+                </div>
+                
+                <div class="page" id="board-30">
+                  <button onclick="showPage('ranking')">חזרה לדירוג</button>
+                  <h1>בורד 30</h1>
+                  <p class="meta">
+                    מחלק: מזרח
+                    &nbsp; | &nbsp;
+                    פגיעות: אין
+                  </p>
+                  <div class="hands">
+                    <div class="north"><h3>צפון</h3><div><b>♠</b> 8754</div><div><b>♥</b> 93</div><div><b>♦</b> 83</div><div><b>♣</b> AT765</div></div>
+                    <div class="west"><h3>מערב</h3><div><b>♠</b> KT9</div><div><b>♥</b> A76</div><div><b>♦</b> KJ9654</div><div><b>♣</b> K</div></div>
+                    <div class="east"><h3>מזרח</h3><div><b>♠</b> AQ32</div><div><b>♥</b> KQT4</div><div><b>♦</b> 72</div><div><b>♣</b> Q83</div></div>
+                    <div class="south"><h3>דרום</h3><div><b>♠</b> J6</div><div><b>♥</b> J852</div><div><b>♦</b> AQT</div><div><b>♣</b> J942</div></div>
+                  </div>
+                </div>
+                
+</body>
+</html>
